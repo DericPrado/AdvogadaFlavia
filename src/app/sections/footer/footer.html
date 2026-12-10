@@ -1,0 +1,53 @@
+<footer class="footer">
+    <div class="container footer__top">
+        <div class="footer__brand">
+            <p class="footer__name">{{ info.nomeCompleto }}</p>
+            <p class="footer__oab">{{ info.oab }} • {{ info.cidade }}</p>
+            <p class="footer__desc">
+                Advocacia Preventiva Empresarial, Compliance, LGPD e Advocacia Consultiva Trabalhista.
+            </p>
+        </div>
+
+        <nav class="footer__links" aria-label="Navegação do rodapé">
+            <h3>Navegação</h3>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#areas-atuacao">Áreas de Atuação</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="footer__links">
+            <h3>Canais Oficiais</h3>
+            <ul>
+                <li>
+                    <a [href]="info.contato.linkedin" target="_blank" rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+                </li>
+                <li>
+                    <a [href]="info.contato.instagram" target="_blank" rel="noopener noreferrer">
+                        Instagram
+                    </a>
+                </li>
+                @if (whatsappUrl) {
+                <li>
+                    <a [href]="whatsappUrl" target="_blank" rel="noopener noreferrer">
+                        WhatsApp
+                    </a>
+                </li>
+                }
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+            <p>© {{ currentYear }} {{ info.nomeCompleto }}. Todos os direitos reservados.</p>
+            <p class="footer__disclaimer">
+                Conteúdo de caráter exclusivamente informativo, em conformidade com o Provimento nº 205/2021 da OAB.
+            </p>
+        </div>
+    </div>
+</footer>

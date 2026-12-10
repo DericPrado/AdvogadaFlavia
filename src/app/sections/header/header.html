@@ -1,0 +1,23 @@
+<header class="header">
+    <div class="container header__inner">
+        <a href="#inicio" class="header__brand" (click)="closeMenu()">
+            <span class="header__name">{{ info.nomeExibicao }}</span>
+            <span class="header__oab">Advocacia • {{ info.oab }}</span>
+        </a>
+
+        <button type="button" class="header__toggle" [attr.aria-expanded]="menuOpen()"
+            aria-label="Abrir menu de navegação" (click)="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="header__nav" [class.header__nav--open]="menuOpen()" aria-label="Navegação principal">
+            <a href="#areas-atuacao" (click)="closeMenu()">Áreas de Atuação</a>
+            <a href="#sobre" (click)="closeMenu()">Sobre</a>
+            <a href="#contato" class="btn btn--primary header__cta" (click)="closeMenu()">
+                Entre em contato
+            </a>
+        </nav>
+    </div>
+</header>

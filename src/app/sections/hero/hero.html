@@ -1,0 +1,45 @@
+<section id="inicio" class="hero">
+    <div class="container hero__grid">
+        <div class="hero__content">
+            <span class="hero__eyebrow">{{ info.oab }} • {{ info.cidade }}</span>
+
+            <h1 class="hero__title">
+                {{ info.slogan }}
+            </h1>
+
+            <p class="hero__subtitle">
+                {{ info.bioResumo }}
+            </p>
+
+            <div class="hero__actions">
+                @if (whatsappUrl) {
+                <a [href]="whatsappUrl" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                    Solicitar Atendimento
+                </a>
+                } @else {
+                <a href="#contato" class="btn btn--primary">
+                    Entrar em Contato
+                </a>
+                }
+                <a href="#areas-atuacao" class="btn btn--outline">
+                    Conhecer Áreas de Atuação
+                </a>
+            </div>
+
+            <ul class="hero__pillars" aria-label="Especialidades principais">
+                <li>Direito Preventivo</li>
+                <li>Compliance</li>
+                <li>LGPD</li>
+                <li>Consultivo Trabalhista</li>
+            </ul>
+        </div>
+
+        <div class="hero__media">
+            <div class="hero__frame">
+                <img src="/images/Flavia.jpg"
+                    alt="Dra. Flávia Bergman, advogada especialista em Direito Empresarial, Compliance e LGPD"
+                    width="520" height="650" fetchpriority="high" />
+            </div>
+        </div>
+    </div>
+</section>
