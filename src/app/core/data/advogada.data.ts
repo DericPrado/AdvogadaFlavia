@@ -39,7 +39,7 @@ export const ADVOGADA_INFO = {
     },
     {
       id: 'consultivo-trabalhista',
-      titulo: 'Advocacia Consultiva Trabalhista',
+      titulo: 'Consultoria de Advocacia Trabalhista',
       resumo:
         'Orientação estratégica na gestão de equipes, auditoria de rotinas de RH e redução de passivos trabalhistas.',
     },
