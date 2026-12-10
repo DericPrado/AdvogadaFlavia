@@ -13,7 +13,7 @@ export const ADVOGADA_INFO = {
   bioResumo:
     'Advogada atuante em Araxá/MG com foco em direito preventivo empresarial, compliance, adequação à LGPD e consultoria trabalhista.',
   contato: {
-    whatsappNumero: '', // Ex: '5534999999999' (deixado em branco por enquanto)
+    whatsappNumero: '5534999446110',
     whatsappMensagem: 'Olá, Dra. Flávia! Vim pelo site e gostaria de agendar uma consultoria.',
     instagram: 'https://www.instagram.com/flaviabergman.adv/',
     linkedin: 'https://www.linkedin.com/in/nucomply/',
